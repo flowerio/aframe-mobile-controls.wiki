@@ -1,3 +1,3 @@
 Welcome to the aframe-mobile-controls wiki!
 
-![twoway-motion](fasility.com/components/twoway-motion/demos/twoway-motion.gif)
+![twoway-motion](https://fasility.com/components/twoway-motion/demos/twoway-motion.gif)
